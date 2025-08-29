@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./output.css" />
+  </head>
+  <body class="bg-[#0f172a] font-serif text-white relative h-screen">
+    <header class="flex justify-center">
+      <button
+        id="btn"
+        class="px-10 py-4 border-[2px] border-#0ea5ea rounded-[50px] text-white"
+      >
+        Show modal
+      </button>
+    </header>
+    <main>
+      <div
+        id="overlay"
+        class="w-full h-full fixed top-0 left-0 bg-black/40 backdroup:blur-[3px] z-10"
+      ></div>
+      <div
+        id="modal"
+        class="fixed w-[700px] left-1/2 top-1/2 -translate-1/2 bg-[#131c31] border-[#222f43] rounded-[16px] p-4 z-20 flex flex-col"
+      >
+        <button class="" id="button-close">x</button>
+        <h4>Modal title</h4>
+        <p>woo-hoo, you're reading this text in a modal!</p>
+      </div>
+    </main>
+    <script src="./index.js"></script>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+@import "tailwindcss";
+button {
+  cursor: pointer;
+}
+
+#modal.active {
+  display: flex;
+}
+#modal:not(.active) {
+  display: none;
+}
+#overlay.active {
+  display: block;
+}
+#overlay:not(.active) {
+  display: none;
+}
